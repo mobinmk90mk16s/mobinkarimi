@@ -6,7 +6,10 @@
   Backend Developer passionate about building reliable and scalable web applications.
 </p>
 
-پ---
+پ-## 👨‍💻 About Me
+---
+
+```php
 <?php
 
 use Illuminate\Support\Facades\Route;
@@ -15,6 +18,7 @@ Route::get('/mobin-karimi', function () {
     return response()->json([
         'name' => 'Mobin Karimi',
         'role' => 'Backend Developer',
+
         'skills' => [
             'PHP',
             'Laravel',
@@ -24,12 +28,15 @@ Route::get('/mobin-karimi', function () {
             'JavaScript',
             'React.js',
         ],
+
         'currently_focusing_on' => [
             'Laravel Development',
             'RESTful API Development',
             'Database Design',
             'MVC Architecture',
         ],
+
         'motto' => 'Turning Ideas Into Code.',
     ]);
 });
+```

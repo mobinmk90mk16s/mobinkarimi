@@ -85,3 +85,11 @@ Route::get('/mobin-karimi', function () {
 <td align="center"><img src="https://skillicons.dev/icons?i=npm" width="45"><br>npm</td>
 </tr>
 </table>
+
+---
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=mobinmk90mk16s&show_icons=true&theme=tokyonight&bg_color=080F1E&title_color=38BDF8&icon_color=1D4ED8&text_color=E2E8F0&hide_border=true&count_private=true" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mobinmk90mk16s&layout=compact&theme=tokyonight&bg_color=080F1E&title_color=38BDF8&text_color=E2E8F0&hide_border=true" width="40%" />
+</p>

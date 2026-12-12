@@ -5,3 +5,45 @@
 <p align="center">
   Backend Developer passionate about building reliable and scalable web applications.
 </p>
+
+پ---
+---
+
+<h2 align="center">👨‍💻 About Me</h2>
+
+```javascript
+class MobinKarimi {
+  constructor() {
+    this.name = "Mobin Karimi";
+    this.role = "Backend Developer";
+
+    this.skills = [
+      "PHP",
+      "Laravel",
+      "MySQL",
+      "REST API",
+      "JavaScript",
+      "React.js"
+    ];
+
+    this.currentFocus = [
+      "Building Web Applications",
+      "Backend Development",
+      "Database Design",
+      "Writing Clean Code"
+    ];
+
+    this.interests = [
+      "Software Engineering",
+      "Web Development",
+      "Problem Solving",
+      "Modern Technologies"
+    ];
+  }
+
+  motto() {
+    return "Turning Ideas Into Code.";
+  }
+}
+
+const mobin = new MobinKarimi();

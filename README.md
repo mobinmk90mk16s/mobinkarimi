@@ -46,7 +46,7 @@ Route::get('/mobin-karimi', function () {
 
 ### 🎨 Frontend Development
 
-<table>
+<table align="center">
 <tr>
 <td align="center"><img src="https://skillicons.dev/icons?i=html" width="45"><br>HTML5</td>
 <td align="center"><img src="https://skillicons.dev/icons?i=css" width="45"><br>CSS3</td>
@@ -59,7 +59,7 @@ Route::get('/mobin-karimi', function () {
 
 ### ⚙️ Backend Development
 
-<table>
+<table align="center">
 <tr>
 <td align="center"><img src="https://skillicons.dev/icons?i=php" width="45"><br>PHP</td>
 <td align="center"><img src="https://skillicons.dev/icons?i=laravel" width="45"><br>Laravel</td>
@@ -68,7 +68,7 @@ Route::get('/mobin-karimi', function () {
 
 ### 🗄️ Database
 
-<table>
+<table align="center">
 <tr>
 <td align="center"><img src="https://skillicons.dev/icons?i=mysql" width="45"><br>MySQL</td>
 </tr>
@@ -76,7 +76,7 @@ Route::get('/mobin-karimi', function () {
 
 ### 🔧 Tools & Technologies
 
-<table>
+<table align="center">
 <tr>
 <td align="center"><img src="https://skillicons.dev/icons?i=git" width="45"><br>Git</td>
 <td align="center"><img src="https://skillicons.dev/icons?i=github" width="45"><br>GitHub</td>

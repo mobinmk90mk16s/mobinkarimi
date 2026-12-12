@@ -7,38 +7,29 @@
 </p>
 
 پ---
----
 <?php
 
-namespace App\Developers;
+use Illuminate\Support\Facades\Route;
 
-class MobinKarimi
-{
-    public string $name = "Mobin Karimi";
-
-    public string $role = "Backend Developer";
-
-    public array $skills = [
-        "PHP",
-        "Laravel",
-        "Laravel Blade",
-        "MySQL",
-        "REST API",
-        "JavaScript",
-        "React.js",
-    ];
-
-    public array $currentFocus = [
-        "Building Laravel Applications",
-        "RESTful API Development",
-        "Database Design",
-        "Clean Code & MVC Architecture",
-    ];
-
-    public function motto(): string
-    {
-        return "Turning Ideas Into Code.";
-    }
-}
-
-$mobin = new MobinKarimi();
+Route::get('/mobin-karimi', function () {
+    return response()->json([
+        'name' => 'Mobin Karimi',
+        'role' => 'Backend Developer',
+        'skills' => [
+            'PHP',
+            'Laravel',
+            'Laravel Blade',
+            'MySQL',
+            'REST API',
+            'JavaScript',
+            'React.js',
+        ],
+        'currently_focusing_on' => [
+            'Laravel Development',
+            'RESTful API Development',
+            'Database Design',
+            'MVC Architecture',
+        ],
+        'motto' => 'Turning Ideas Into Code.',
+    ]);
+});

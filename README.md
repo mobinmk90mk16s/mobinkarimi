@@ -9,41 +9,37 @@
 پ---
 ---
 
-<h2 align="center">👨‍💻 About Me</h2>
+<?php
 
-```javascript
-class MobinKarimi {
-  constructor() {
-    this.name = "Mobin Karimi";
-    this.role = "Backend Developer";
+namespace App\Developers;
 
-    this.skills = [
-      "PHP",
-      "Laravel",
-      "MySQL",
-      "REST API",
-      "JavaScript",
-      "React.js"
+class MobinKarimi
+{
+    public string $name = "Mobin Karimi";
+
+    public string $role = "Backend Developer";
+
+    public array $skills = [
+        "PHP",
+        "Laravel",
+        "Laravel Blade",
+        "MySQL",
+        "REST API",
+        "JavaScript",
+        "React.js",
     ];
 
-    this.currentFocus = [
-      "Building Web Applications",
-      "Backend Development",
-      "Database Design",
-      "Writing Clean Code"
+    public array $currentFocus = [
+        "Building Laravel Applications",
+        "RESTful API Development",
+        "Database Design",
+        "Clean Code & MVC Architecture",
     ];
 
-    this.interests = [
-      "Software Engineering",
-      "Web Development",
-      "Problem Solving",
-      "Modern Technologies"
-    ];
-  }
-
-  motto() {
-    return "Turning Ideas Into Code.";
-  }
+    public function motto(): string
+    {
+        return "Turning Ideas Into Code.";
+    }
 }
 
-const mobin = new MobinKarimi();
+$mobin = new MobinKarimi();

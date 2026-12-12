@@ -46,44 +46,42 @@ Route::get('/mobin-karimi', function () {
 
 ### 🎨 Frontend Development
 
-<p align="center">
-  <a href="#"><img src="https://skillicons.dev/icons?i=html" width="50" /><br />HTML5</a>
-  &nbsp;&nbsp;
-  <a href="#"><img src="https://skillicons.dev/icons?i=css" width="50" /><br />CSS3</a>
-  &nbsp;&nbsp;
-  <a href="#"><img src="https://skillicons.dev/icons?i=js" width="50" /><br />JavaScript</a>
-  &nbsp;&nbsp;
-  <a href="#"><img src="https://skillicons.dev/icons?i=react" width="50" /><br />React.js</a>
-  &nbsp;&nbsp;
-  <a href="#"><img src="https://skillicons.dev/icons?i=tailwind" width="50" /><br />Tailwind</a>
-  &nbsp;&nbsp;
-  <a href="#"><img src="https://skillicons.dev/icons?i=bootstrap" width="50" /><br />Bootstrap</a>
-</p>
+<table>
+<tr>
+<td align="center"><img src="https://skillicons.dev/icons?i=html" width="45"><br>HTML5</td>
+<td align="center"><img src="https://skillicons.dev/icons?i=css" width="45"><br>CSS3</td>
+<td align="center"><img src="https://skillicons.dev/icons?i=js" width="45"><br>JavaScript</td>
+<td align="center"><img src="https://skillicons.dev/icons?i=react" width="45"><br>React.js</td>
+<td align="center"><img src="https://skillicons.dev/icons?i=tailwind" width="45"><br>Tailwind</td>
+<td align="center"><img src="https://skillicons.dev/icons?i=bootstrap" width="45"><br>Bootstrap</td>
+</tr>
+</table>
 
 ### ⚙️ Backend Development
 
-<p align="center">
-  <a href="#"><img src="https://skillicons.dev/icons?i=php" width="50" /><br />PHP</a>
-  &nbsp;&nbsp;
-  <a href="#"><img src="https://skillicons.dev/icons?i=laravel" width="50" /><br />Laravel</a>
-</p>
+<table>
+<tr>
+<td align="center"><img src="https://skillicons.dev/icons?i=php" width="45"><br>PHP</td>
+<td align="center"><img src="https://skillicons.dev/icons?i=laravel" width="45"><br>Laravel</td>
+</tr>
+</table>
 
 ### 🗄️ Database
 
-<p align="center">
-  <a href="#"><img src="https://skillicons.dev/icons?i=mysql" width="50" /><br />MySQL</a>
-</p>
+<table>
+<tr>
+<td align="center"><img src="https://skillicons.dev/icons?i=mysql" width="45"><br>MySQL</td>
+</tr>
+</table>
 
 ### 🔧 Tools & Technologies
 
-<p align="center">
-  <a href="#"><img src="https://skillicons.dev/icons?i=git" width="50" /><br />Git</a>
-  &nbsp;&nbsp;
-  <a href="#"><img src="https://skillicons.dev/icons?i=github" width="50" /><br />GitHub</a>
-  &nbsp;&nbsp;
-  <a href="#"><img src="https://skillicons.dev/icons?i=vscode" width="50" /><br />VS Code</a>
-  &nbsp;&nbsp;
-  <a href="#"><img src="https://skillicons.dev/icons?i=vite" width="50" /><br />Vite</a>
-  &nbsp;&nbsp;
-  <a href="#"><img src="https://skillicons.dev/icons?i=npm" width="50" /><br />npm</a>
-</p>
+<table>
+<tr>
+<td align="center"><img src="https://skillicons.dev/icons?i=git" width="45"><br>Git</td>
+<td align="center"><img src="https://skillicons.dev/icons?i=github" width="45"><br>GitHub</td>
+<td align="center"><img src="https://skillicons.dev/icons?i=vscode" width="45"><br>VS Code</td>
+<td align="center"><img src="https://skillicons.dev/icons?i=vite" width="45"><br>Vite</td>
+<td align="center"><img src="https://skillicons.dev/icons?i=npm" width="45"><br>npm</td>
+</tr>
+</table>
